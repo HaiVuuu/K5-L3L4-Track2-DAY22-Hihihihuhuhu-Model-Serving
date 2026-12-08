@@ -11,8 +11,10 @@
 | Vai trò | Họ tên / GitHub | Nhánh Git | Môi trường chạy |
 |---|---|---|---|
 | **Thành viên 1 (Dev 1 · Kaggle GPU)** | `Nguyễn Đình Vũ Hải` | `feat/kaggle-quant-sweep` | Kaggle GPU (`T4` / `P100`, 15–16 GB VRAM) |
-| **Thành viên 2 (Dev 2 · KV & Prompt)** | `Vũ Tiến Hùng` | `feat/dev2-kv-prompt` | Laptop hoặc Kaggle |
+| **Thành viên 2 (Dev 2 · KV & Prompt)** | `Vũ Tiến Hùng` · MSSV `2A202603882` | `feat/dev2-kv-prompt` | Laptop hoặc Kaggle |
 | **Thành viên 3 (Dev 3 · Report & QA)** | `Nguyễn Đình Minh` | `feat/dev3-report-qa` | Bất kỳ laptop nào (không cần GPU) |
+
+Thông tin học viên Dev 2: lớp `L3B` · group `G08` · nhóm học viên `T062 — arXiv`.
 
 ---
 
